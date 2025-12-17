@@ -1,0 +1,4158 @@
+{
+  "crId": "",
+  "fares": {
+    "010126": {
+      "cur": "₹",
+      "fr": "4,855",
+      "clr": "#16be48",
+      "txt": "Thu, Jan 1",
+      "lFrTxt": "₹ 4,855",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "010226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Feb 1",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "010326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sun, Mar 1",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "010426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Apr 1",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "010526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Fri, May 1",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "010626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Jun 1",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "010726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Wed, Jul 1",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "010826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sat, Aug 1",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "020126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Jan 2",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "020226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Feb 2",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "020326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Mon, Mar 2",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "020426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Apr 2",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "020526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sat, May 2",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "020626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Jun 2",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "020726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Thu, Jul 2",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "020826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sun, Aug 2",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "030126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Jan 3",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "030226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Tue, Feb 3",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "030326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Tue, Mar 3",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "030426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Apr 3",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "030526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, May 3",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "030626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Jun 3",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "030726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Fri, Jul 3",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "030826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Mon, Aug 3",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "040126": {
+      "cur": "₹",
+      "fr": "5,338",
+      "clr": "#16be48",
+      "txt": "Sun, Jan 4",
+      "lFrTxt": "₹ 5,338",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "040226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Feb 4",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "040326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Wed, Mar 4",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "040426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Apr 4",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "040526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Mon, May 4",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "040626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Jun 4",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "040726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Sat, Jul 4",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "040826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Tue, Aug 4",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "050126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Jan 5",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "050226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Feb 5",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "050326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Thu, Mar 5",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "050426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sun, Apr 5",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "050526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Tue, May 5",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "050626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Jun 5",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "050726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Sun, Jul 5",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "050826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Wed, Aug 5",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "060126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Jan 6",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "060226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Feb 6",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "060326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Fri, Mar 6",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "060426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Apr 6",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "060526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Wed, May 6",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "060626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Jun 6",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "060726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Mon, Jul 6",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "060826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Thu, Aug 6",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "070126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Jan 7",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "070226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Feb 7",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "070326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sat, Mar 7",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "070426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Apr 7",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "070526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Thu, May 7",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "070626": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, Jun 7",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "070726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Tue, Jul 7",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "070826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Fri, Aug 7",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "080126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Jan 8",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "080226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Feb 8",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "080326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sun, Mar 8",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "080426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Apr 8",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "080526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Fri, May 8",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "080626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Jun 8",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "080726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Wed, Jul 8",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "080826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sat, Aug 8",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "090126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Jan 9",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "090226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Feb 9",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "090326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Mon, Mar 9",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "090426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Apr 9",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "090526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sat, May 9",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "090626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Jun 9",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "090726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Thu, Jul 9",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "090826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sun, Aug 9",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "100126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Jan 10",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "100226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Feb 10",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "100326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Tue, Mar 10",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "100426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Apr 10",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "100526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, May 10",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "100626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Jun 10",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "100726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Fri, Jul 10",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "100826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Mon, Aug 10",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "110126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Jan 11",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "110226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Feb 11",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "110326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Wed, Mar 11",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "110426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Apr 11",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "110526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Mon, May 11",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "110626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Jun 11",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "110726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Sat, Jul 11",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "110826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Tue, Aug 11",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "120126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Jan 12",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "120226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Feb 12",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "120326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Thu, Mar 12",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "120426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sun, Apr 12",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "120526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Tue, May 12",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "120626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Jun 12",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "120726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Sun, Jul 12",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "120826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Wed, Aug 12",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "130126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Jan 13",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "130226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Feb 13",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "130326": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Mar 13",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "130426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Apr 13",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "130526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Wed, May 13",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "130626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Jun 13",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "130726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Mon, Jul 13",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "130826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Thu, Aug 13",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "140126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Jan 14",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "140226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Feb 14",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "140326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sat, Mar 14",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "140426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Apr 14",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "140526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Thu, May 14",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "140626": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Sun, Jun 14",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "140726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Tue, Jul 14",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "140826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Fri, Aug 14",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "150126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Jan 15",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "150226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Feb 15",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "150326": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sun, Mar 15",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "150426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Apr 15",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "150526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Fri, May 15",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "150626": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Mon, Jun 15",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "150726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Wed, Jul 15",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "150826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sat, Aug 15",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "160126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Jan 16",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "160226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Mon, Feb 16",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "160326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Mon, Mar 16",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "160426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Apr 16",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "160526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sat, May 16",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "160626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Jun 16",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "160726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Thu, Jul 16",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "160826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sun, Aug 16",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "161225": {
+      "cur": "₹",
+      "fr": "6,362",
+      "clr": "",
+      "txt": "Tue, Dec 16",
+      "lFrTxt": "₹ 6,362",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Jan 17",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Tue, Feb 17",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Tue, Mar 17",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Apr 17",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, May 17",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "170626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Jun 17",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "170726": {
+      "cur": "",
+      "fr": "",
+      "clr": "#808080",
+      "txt": "Fri, Jul 17",
+      "lFrTxt": "View",
+      "lTracking": {
+        "omnitureID": "fare_calendar_view_shown_clicked",
+        "pdtTrackingId": "fare_calendar_view_shown_clicked",
+        "xdmData": {
+          "event_type": "action",
+          "event_name": "content-clicked",
+          "event_value": "fare_calendar_view_shown_clicked"
+        }
+      }
+    },
+    "170826": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Mon, Aug 17",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "171225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Dec 17",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Jan 18",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Wed, Feb 18",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Wed, Mar 18",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Apr 18",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Mon, May 18",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "180626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Jun 18",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "180726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sat, Jul 18",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "181225": {
+      "cur": "₹",
+      "fr": "4,855",
+      "clr": "#16be48",
+      "txt": "Thu, Dec 18",
+      "lFrTxt": "₹ 4,855",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "190126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Jan 19",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "190226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Thu, Feb 19",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "190326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Thu, Mar 19",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "190426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sun, Apr 19",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "190526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Tue, May 19",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "190626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Jun 19",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "190726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sun, Jul 19",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "191225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Dec 19",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Jan 20",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Fri, Feb 20",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Fri, Mar 20",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Apr 20",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Wed, May 20",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "200626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Jun 20",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "200726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Mon, Jul 20",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "201225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Dec 20",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "210126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Jan 21",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "210226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sat, Feb 21",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "210326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Sat, Mar 21",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "210426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Apr 21",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "210526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Thu, May 21",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "210626": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, Jun 21",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "210726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Tue, Jul 21",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "211225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Dec 21",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Jan 22",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Feb 22",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Sun, Mar 22",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220426": {
+      "cur": "₹",
+      "fr": "6,039",
+      "clr": "#16be48",
+      "txt": "Wed, Apr 22",
+      "lFrTxt": "₹ 6,039",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Fri, May 22",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "220626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Jun 22",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "220726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Wed, Jul 22",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "221225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Dec 22",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Jan 23",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Mon, Feb 23",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230326": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Mar 23",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230426": {
+      "cur": "₹",
+      "fr": "6,039",
+      "clr": "#16be48",
+      "txt": "Thu, Apr 23",
+      "lFrTxt": "₹ 6,039",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sat, May 23",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "230626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Jun 23",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "230726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Thu, Jul 23",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "231225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Dec 23",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Jan 24",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240226": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Feb 24",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Tue, Mar 24",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Apr 24",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, May 24",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "240626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Jun 24",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "240726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Fri, Jul 24",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "241225": {
+      "cur": "₹",
+      "fr": "4,855",
+      "clr": "#16be48",
+      "txt": "Wed, Dec 24",
+      "lFrTxt": "₹ 4,855",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "250126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Jan 25",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "250226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Wed, Feb 25",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "250326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Wed, Mar 25",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "250426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Apr 25",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "250526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Mon, May 25",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "250626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Jun 25",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "250726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sat, Jul 25",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "251225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Dec 25",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "260126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Jan 26",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "260226": {
+      "cur": "₹",
+      "fr": "5,550",
+      "clr": "#16be48",
+      "txt": "Thu, Feb 26",
+      "lFrTxt": "₹ 5,550",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "260326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Thu, Mar 26",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "260426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sun, Apr 26",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "260526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Tue, May 26",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "260626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Fri, Jun 26",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "260726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Sun, Jul 26",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "261225": {
+      "cur": "₹",
+      "fr": "4,855",
+      "clr": "#16be48",
+      "txt": "Fri, Dec 26",
+      "lFrTxt": "₹ 4,855",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "270126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Tue, Jan 27",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "270226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Fri, Feb 27",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "270326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Fri, Mar 27",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "270426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Apr 27",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "270526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Wed, May 27",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "270626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Sat, Jun 27",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "270726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Mon, Jul 27",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "271225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Dec 27",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "280126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Jan 28",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "280226": {
+      "cur": "₹",
+      "fr": "5,500",
+      "clr": "#16be48",
+      "txt": "Sat, Feb 28",
+      "lFrTxt": "₹ 5,500",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "280326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Sat, Mar 28",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "280426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Apr 28",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "280526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Thu, May 28",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "280626": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, Jun 28",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "280726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Tue, Jul 28",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "281225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sun, Dec 28",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "290126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Thu, Jan 29",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "290326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Sun, Mar 29",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "290426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Wed, Apr 29",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "290526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Fri, May 29",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "290626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Mon, Jun 29",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "290726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Wed, Jul 29",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "291225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Mon, Dec 29",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "300126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Fri, Jan 30",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "300326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Mon, Mar 30",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "300426": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Thu, Apr 30",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "300526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sat, May 30",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "300626": {
+      "cur": "₹",
+      "fr": "7,078",
+      "clr": "",
+      "txt": "Tue, Jun 30",
+      "lFrTxt": "₹ 7,078",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "300726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Thu, Jul 30",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "301225": {
+      "cur": "₹",
+      "fr": "5,046",
+      "clr": "#16be48",
+      "txt": "Tue, Dec 30",
+      "lFrTxt": "₹ 5,046",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "310126": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Sat, Jan 31",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "310326": {
+      "cur": "₹",
+      "fr": "7,034",
+      "clr": "",
+      "txt": "Tue, Mar 31",
+      "lFrTxt": "₹ 7,034",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    },
+    "310526": {
+      "cur": "₹",
+      "fr": "7,179",
+      "clr": "",
+      "txt": "Sun, May 31",
+      "lFrTxt": "₹ 7,179",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "310726": {
+      "cur": "₹",
+      "fr": "6,278",
+      "clr": "#16be48",
+      "txt": "Fri, Jul 31",
+      "lFrTxt": "₹ 6,278",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "Air India",
+        "codes": [
+          "AI"
+        ]
+      }
+    },
+    "311225": {
+      "cur": "₹",
+      "fr": "4,774",
+      "clr": "#16be48",
+      "txt": "Wed, Dec 31",
+      "lFrTxt": "₹ 4,774",
+      "lTracking": {
+        "omnitureID": "fare_calendar_price_shown_clicked",
+        "pdtTrackingId": "fare_calendar_price_shown_clicked"
+      },
+      "airlineInfo": {
+        "name": "IndiGo",
+        "codes": [
+          "6E"
+        ]
+      }
+    }
+  },
+  "dateFormat": "EEE, dd MMM",
+  "notFoundTxt": "Search",
+  "activeDate": "161225",
+  "rtFooterText": "Showing our lowest prices in \u003cb\u003e₹\u003c/b\u003e",
+  "rtInfoBackgroundColor": "#EAF5FF",
+  "rtRangeDays": 0,
+  "airlineIconUrl": "https://imgak.mmtcdn.com/flights/assets/media/dt/common/icons/{airline}.png?v=1"
+}
