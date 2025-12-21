@@ -18,5 +18,4 @@ Thumbs.db
 # Local config
 *.env
 
-#utils
-utils/TelegramNotifier.java
+src/test/java/utils/TelegramNotifier.java
