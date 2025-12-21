@@ -2,24 +2,11 @@ package FlightFareFetch;
 
 import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.devtools.DevTools;
-import org.openqa.selenium.devtools.v123.network.Network;
-import org.openqa.selenium.devtools.v123.network.model.Response;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import utils.NetworkCaptureUtil;
 
 import java.time.Duration;
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Optional;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.atomic.AtomicReference;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-
-
 public class MakeMyTripAutomation {
     public static void performSearch(WebDriver driver, String source, String destination, String depDate, String retDate) throws InterruptedException {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
@@ -34,8 +21,12 @@ public class MakeMyTripAutomation {
             System.out.println("No popup");
         }
 
-        // Click Flights safely
-        //safeClick(driver, By.xpath("//span[text()='Flights']"));
+        //Start Network connection
+        NetworkCaptureUtil.startNetworkCapture(
+                (ChromeDriver) driver,
+                "MakeMyTrip"// 👈 allow all
+        );
+
 
         // Click FROM safely (handles late overlays)
         safeClick(driver, By.id("fromCity"));
@@ -47,12 +38,10 @@ public class MakeMyTripAutomation {
                 )
         );
         fromInput.sendKeys(source);
-        Thread.sleep(2000);
+        Thread.sleep(3000);
 
-        // Select suggestion
-        safeClick(driver, By.xpath(
-                "//ul[contains(@class,'react-autosuggest__suggestions-list')]//li[1]"
-        ));
+        // Select the first suggestion
+        selectFirstSuggestion(driver);
 
         // Click TO safely (handles late overlays)
         safeClick(driver, By.id("toCity"));
@@ -64,30 +53,18 @@ public class MakeMyTripAutomation {
                 )
         );
         toInput.sendKeys(destination);
-        Thread.sleep(2000);
+        Thread.sleep(3000);
 
-        // Select suggestion
-        safeClick(driver, By.xpath(
-                "//ul[contains(@class,'react-autosuggest__suggestions-list')]//li[1]"
-        ));
+        // Select the first suggestion
+        selectFirstSuggestion(driver);
+
+        Thread.sleep(8000); // ONLY to allow network calls to complete
 
         //Click Search button
         safeClick(driver, By.xpath(
                 "//a[@class='primaryBtn font24 latoBold widgetSearchBtn ']"
         ));
 
-
-
-    }
-
-
-    public static void stabilizeUI(WebDriver driver) {
-        try {
-            WebElement body = driver.findElement(By.tagName("body"));
-            if (!body.equals(driver.switchTo().activeElement())) {
-                body.click();
-            }
-        } catch (Exception ignored) {}
     }
 
     public static void safeClick(WebDriver driver, By locator) {
@@ -110,6 +87,16 @@ public class MakeMyTripAutomation {
         ((JavascriptExecutor) driver).executeScript("arguments[0].click();", el);
     }
 
+    public static void selectFirstSuggestion(WebDriver driver) {
+        By firstSuggestion = By.xpath(
+                "((//ul[contains(@class,'airportList')]/li)[1] | " +
+                        "(//li[contains(@class,'react-autosuggest')]))[1]"
+        );
 
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+        wait.until(ExpectedConditions.visibilityOfElementLocated(firstSuggestion));
 
+        // Click the first suggestion safely
+        safeClick(driver, firstSuggestion);
+    }
 }

@@ -1,19 +1,9 @@
 package FlightFareFetch;
-
-import org.apache.poi.ss.usermodel.Sheet;
-import org.apache.poi.ss.usermodel.Workbook;
-import org.apache.poi.ss.usermodel.WorkbookFactory;
-import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
-import org.openqa.selenium.devtools.DevTools;
-import org.openqa.selenium.devtools.v123.network.Network;
 
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.IOException;
 import java.util.*;
 
 public class TestFlight {
@@ -21,7 +11,9 @@ public class TestFlight {
         ReadData excel = new ReadData();
         WebDriver driver = null;
         try {
-            driver = new ChromeDriver();
+            ChromeOptions options = new ChromeOptions();
+            options.setBinary("D:\\My_Work\\Proj_jdk\\Browsers\\chrome-win64\\chrome.exe"); // your path
+            driver = new ChromeDriver(options);
             driver.manage().window().maximize();
 
             excel.ReadExcel();
@@ -39,38 +31,47 @@ public class TestFlight {
                         driver.get(url);
                         System.out.println("Opening: " + url);
                         isFirstUrl = false;
-                    }
-                    else{
+                    } else {
                         System.out.println("Opening: " + url);
                         ((JavascriptExecutor) driver).executeScript("window.open('" + url + "', '_blank');");
                         ArrayList<String> tabs = new ArrayList<>(driver.getWindowHandles());
                         driver.switchTo().window(tabs.get(tabs.size() - 1));
                     }
-
-                    //Thread.sleep(2000); // wait for 2 seconds
-                    //closePopupIfPresent(driver, url);
                     String source = row.get("Source");
                     String destination = row.get("Destination");
                     String depDate = row.get("DepartureDate");
                     String retDate = row.get("ReturnDate");
+
+                    Map<String, Object> lowest = null;
                     if (url.contains("makemytrip")) {
                         MakeMyTripAutomation.performSearch(driver, source, destination, depDate, retDate);
-                        MakeMyTripReader.MakeMyTripFare();
-
-//                    } else if (url.contains("goibibo")) {
-//                        GoibiboAutomation.performSearch(driver, source, destination, depDate, retDate);
-//                    } else if (url.contains("cleartrip")) {
-//                      CleartripAutomation.performSearch(driver, source, destination, depDate, retDate);
+                        LowestFare.getLowest("D:\\My_Work\\Proj_jdk\\output\\json\\MakeMyTrip_response.json");
+                    } else if (url.contains("goibibo")) {
+                        GoibiboAutomation.performSearch(driver, source, destination, depDate, retDate);
+                        LowestFare.getLowest("D:\\My_Work\\Proj_jdk\\output\\json\\Goibibo_response.json");
+                    } else if (url.contains("cleartrip")) {
+                        CleartripAutomation.performSearch(driver, source, destination, depDate, retDate);
+                        LowestFare.getLowest("D:\\My_Work\\Proj_jdk\\output\\json\\Cleartrip_response.json");
+                    } else {
+                        break;
                     }
-//                    else{
-//                        break;
-//                    }
+                    // Process the returned lowest fare
+                    if (lowest != null) {
+                        double minPrice = (double) lowest.get("minPrice");
+                        Iterable<String> dates = (Iterable<String>) lowest.get("dates");
+
+                        StringBuilder message = new StringBuilder();
+                        message.append("Lowest price: ₹").append(minPrice).append("\nDates with lowest price:\n");
+                        for (String date : dates) {
+                            message.append(date).append("\n");
+                        }
+
+                        // Now you can use this message for email, Telegram, or logging
+                        System.out.println(message);
+                    }
                 }
 
             }
-
-
-
         } catch (Exception e) {
             e.printStackTrace();
         } finally {
@@ -79,9 +80,9 @@ public class TestFlight {
             } catch (Exception e) {
                 e.printStackTrace();
             }
-//            if (driver != null) {
-//                driver.quit();
-//            }
+            if (driver != null) {
+                driver.quit();
+            }
         }
     }
 }
